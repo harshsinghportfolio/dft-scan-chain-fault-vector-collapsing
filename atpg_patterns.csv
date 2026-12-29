@@ -1,0 +1,5 @@
+vector_id,scan_state_msb_first,primary_inputs_in_spec_order,expected_capture_msb_first,detected_raw_faults
+10,0100,10,1111,16
+29,1110,01,0001,11
+58,0111,10,0000,15
+4,1000,00,0000,12

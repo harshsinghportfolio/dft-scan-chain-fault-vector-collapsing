@@ -1,0 +1,6 @@
+step,vector_id,scan_in_serial_order,primary_inputs_in_spec_order,expected_scan_out_serial_order
+1,10,0100,10,0000
+2,29,1110,01,1111
+3,58,0111,10,0001
+4,4,1000,00,0000
+5,unload,0000,,0000

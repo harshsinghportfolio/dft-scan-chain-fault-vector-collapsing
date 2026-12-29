@@ -1,0 +1,37 @@
+fault,detecting_selected_vector_ids
+q0/SA0,58
+q0/SA1,10 4
+q1/SA0,29 58
+q1/SA1,10
+q2/SA0,10 29
+q2/SA1,4
+q3/SA0,29
+q3/SA1,10 58
+a/SA0,10 58
+a/SA1,4
+b/SA0,29
+b/SA1,10 58 4
+n0/SA0,10
+n0/SA1,58 4
+n1/SA0,29
+n1/SA1,58 4
+n2/SA0,10 29
+n2/SA1,58 4
+n3/SA0,29
+n3/SA1,10 58 4
+n4/SA0,10
+n4/SA1,29 58 4
+n5/SA0,10
+n5/SA1,58
+n6/SA0,10
+n6/SA1,58
+n7/SA0,10
+n7/SA1,58
+n8/SA0,10
+n8/SA1,29 4
+n9/SA0,10
+n9/SA1,29 58 4
+n10/SA0,10
+n10/SA1,29 58 4
+n11/SA0,
+n11/SA1,
