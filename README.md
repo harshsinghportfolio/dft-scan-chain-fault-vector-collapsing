@@ -4,7 +4,7 @@ A small reproducible DFT portfolio project for Harsh Singh. Verilog structural d
 
 ## Measured reference-model results
 
-- 36 raw fault sites (SA0/SA1 cases)
+- 36 modeled stuck-at fault cases at 18 signal stems
 - 29 fault equivalence groups (including undetectable)
 - 4 selected patterns; 34/36 modeled faults detected (94.44%)
 
@@ -29,7 +29,7 @@ make test    # generate reports + Python unit tests
 make sim     # run the supplied Verilog scan testbench
 ```
 
-Python tests have been executed successfully. Icarus Verilog was unavailable in the preparation environment; the HDL testbench and CI workflow are included for running after installation. Cadence Modus was not executed.
+Python reference tests and actual Icarus Verilog RTL simulation passed on Ubuntu GitHub Actions. The captured VCD was checked against the pattern memory, including pre-edge and post-edge state and scan output. Cadence Modus licensed execution is pending.
 
 ## Files
 
@@ -45,3 +45,27 @@ Python tests have been executed successfully. Icarus Verilog was unavailable in 
 Scope: single stuck-at faults at modeled primary-input and gate-output stems. No transition, branch, scan mux, clock, flop-internal, physical defect or technology-mapped coverage claim. Full-chain flush observes the final captured response. This is an educational, exhaustive ATPG method intended for small digital circuits; it is not a commercial ATPG replacement.
 
 The root contains a flat runnable version and generated report snapshots for browsing. The source.zip contains the original organized tree and CI workflow. `make test` regenerates reports/ locally.
+
+<!-- waveform-verification -->
+## Verified RTL waveform and score
+
+**Icarus Verilog simulation: PASS — 24/24 shift/capture clocks verified.**  Zero state or scan output mismatches.
+
+![Verified scan-chain RTL waveform](waveform.svg)
+
+| Metric | Result |
+|---|---:|
+| Scan chain length | 4 bits |
+| Verified shift cycles | 20 |
+| Verified capture cycles | 4 |
+| RTL sequence pass rate | 100% (24/24) |
+| Python reference modeled stuck-at coverage | 94.44% (34/36) |
+| Selected ATPG patterns | 4 |
+
+- [VCD waveform — open in GTKWave](waveform.vcd)
+- [Full-size waveform diagram](waveform.svg)
+- [Machine-readable verification score](waveform_report.json)
+- [Icarus Verilog simulation log](simulation.log)
+- [Waveform validation and renderer](verify_and_render_waveform.py)
+
+The RTL waveform verifies the supplied fault-free test sequence. Stuck-at fault coverage is a separate Python reference-model metric, not Cadence Modus coverage. No licensed Modus run is claimed.

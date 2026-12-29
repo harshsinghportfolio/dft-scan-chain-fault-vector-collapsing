@@ -1,0 +1,26 @@
+python3 atpg.py
+{
+  "scan_bits": 4,
+  "exhaustive_vectors": 64,
+  "raw_faults": 36,
+  "equivalence_groups_including_undetectable": 29,
+  "detectable_equivalence_groups": 28,
+  "detectable_raw_faults": 34,
+  "undetectable_raw_faults": 2,
+  "distinct_nonempty_detection_sets": 45,
+  "selected_atpg_patterns": 4,
+  "raw_fault_coverage_percent": 94.44,
+  "baseline_shift_cycles_including_unload": 20,
+  "compact_shift_cycles_including_unload": 14,
+  "recovery_patterns": 0,
+  "baseline_detected_raw_faults": 34,
+  "compact_detected_raw_faults": 34,
+  "selected_sequence_detected_raw_faults": 34,
+  "sequence_strategy": "full-scan"
+}
+python3 test_atpg.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK

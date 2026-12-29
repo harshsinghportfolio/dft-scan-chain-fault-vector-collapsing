@@ -1,0 +1,15 @@
+{
+  "simulator": "Icarus Verilog (iverilog/vvp)",
+  "rtl_waveform_validation": "PASS",
+  "scan_chain_bits": 4,
+  "checked_rising_edges": 24,
+  "verified_rising_edges": 24,
+  "shift_edges": 20,
+  "capture_edges": 4,
+  "state_and_scan_output_mismatches": 0,
+  "reference_modeled_fault_coverage_percent": 94.44,
+  "reference_detected_raw_faults": 34,
+  "reference_raw_faults": 36,
+  "selected_atpg_patterns": 4,
+  "cadence_modus_execution": "not run (licensed tool required)"
+}
